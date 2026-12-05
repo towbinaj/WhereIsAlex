@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-11-29T22:36:40.850Z",
+  "_generatedAt": "2026-12-05T13:09:22.351Z",
   "person": "Alex",
   "displayTimeZone": "America/New_York",
   "fiscalYear": {
@@ -3187,8 +3187,37 @@
       ]
     },
     {
+      "date": "2027-01-04",
+      "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-01-04",
+          "title": "Trunk 1",
+          "location": "",
+          "notes": "",
+          "allDay": false,
+          "startTime": "0700",
+          "endTime": "1500",
+          "uid": "6342e989-0a06-4712-95fc-d8ec789c89d3",
+          "category": "clinical"
+        }
+      ]
+    },
+    {
       "date": "2027-01-05",
       "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-01-05",
+          "title": "Office",
+          "location": "",
+          "notes": "",
+          "allDay": true,
+          "startTime": null,
+          "endTime": null,
+          "uid": "74103c08-44b0-42be-8115-b348991c20cf",
+          "category": "office"
+        },
         {
           "calendar": "qgenda",
           "date": "2027-01-05",
@@ -3204,8 +3233,37 @@
       ]
     },
     {
+      "date": "2027-01-06",
+      "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-01-06",
+          "title": "Office",
+          "location": "",
+          "notes": "",
+          "allDay": true,
+          "startTime": null,
+          "endTime": null,
+          "uid": "49a5c92f-db40-4676-b4b0-4a5f5d405e37",
+          "category": "office"
+        }
+      ]
+    },
+    {
       "date": "2027-01-07",
       "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-01-07",
+          "title": "Office",
+          "location": "",
+          "notes": "",
+          "allDay": true,
+          "startTime": null,
+          "endTime": null,
+          "uid": "bad03b0a-12d4-4cab-92fb-5f7b21c79287",
+          "category": "office"
+        },
         {
           "calendar": "qgenda",
           "date": "2027-01-07",
@@ -3217,6 +3275,23 @@
           "endTime": "0830",
           "uid": "7f5c5ad5-f7a5-4a77-b785-022a5a063425",
           "category": "conference"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-01-08",
+          "title": "Office",
+          "location": "",
+          "notes": "",
+          "allDay": true,
+          "startTime": null,
+          "endTime": null,
+          "uid": "434de30d-efb1-4b7c-afb5-3d5df9839cb4",
+          "category": "office"
         }
       ]
     },
