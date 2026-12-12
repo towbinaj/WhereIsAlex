@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-10T19:27:10.734Z",
+  "_generatedAt": "2026-12-12T19:27:02.337Z",
   "person": "Alex",
   "displayTimeZone": "America/New_York",
   "fiscalYear": {
@@ -3347,6 +3347,57 @@
       ]
     },
     {
+      "date": "2027-01-20",
+      "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-01-20",
+          "title": "Office",
+          "location": "",
+          "notes": "",
+          "allDay": true,
+          "startTime": null,
+          "endTime": null,
+          "uid": "2f2e2a50-d34f-4ff4-aba1-23225bbb7a4c",
+          "category": "office"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-01-21",
+          "title": "Off",
+          "location": "",
+          "notes": "",
+          "allDay": true,
+          "startTime": null,
+          "endTime": null,
+          "uid": "4969e267-893d-4afd-8023-53f75c22a9d4",
+          "category": "away"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-01-22",
+          "title": "Off",
+          "location": "",
+          "notes": "",
+          "allDay": true,
+          "startTime": null,
+          "endTime": null,
+          "uid": "61c937b6-45c3-4b7a-86d1-7b0d3b75650a",
+          "category": "away"
+        }
+      ]
+    },
+    {
       "date": "2027-01-26",
       "assignments": [
         {
@@ -3583,6 +3634,40 @@
           "endTime": "1300",
           "uid": "b24ef53e-f0d5-42b1-a897-5fda8a433ec2",
           "category": "conference"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-24",
+      "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-02-24",
+          "title": "Office",
+          "location": "",
+          "notes": "",
+          "allDay": true,
+          "startTime": null,
+          "endTime": null,
+          "uid": "3a738488-3c4a-4133-86db-36ca961594fa",
+          "category": "office"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-25",
+      "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-02-25",
+          "title": "Off",
+          "location": "",
+          "notes": "",
+          "allDay": true,
+          "startTime": null,
+          "endTime": null,
+          "uid": "be2fdfef-0d39-4e02-86b3-7cbb0f21d5e6",
+          "category": "away"
         }
       ]
     },
