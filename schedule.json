@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-14T20:37:44.130Z",
+  "_generatedAt": "2026-12-16T22:58:34.397Z",
   "person": "Alex",
   "displayTimeZone": "America/New_York",
   "fiscalYear": {
@@ -3003,9 +3003,9 @@
           "date": "2026-12-26",
           "title": "WE/HOL Beeper",
           "location": "",
-          "notes": "fluoro backup for JD ML pay 230p-10",
+          "notes": "",
           "allDay": false,
-          "startTime": "0700",
+          "startTime": "1430",
           "endTime": "2200",
           "uid": "956e9377-6640-43bf-b264-be8fd593564a",
           "category": "call"
