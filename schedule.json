@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-16T22:58:34.397Z",
+  "_generatedAt": "2026-12-17T20:26:19.622Z",
   "person": "Alex",
   "displayTimeZone": "America/New_York",
   "fiscalYear": {
@@ -3296,8 +3296,37 @@
       ]
     },
     {
+      "date": "2027-01-11",
+      "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-01-11",
+          "title": "Fluoro",
+          "location": "",
+          "notes": "",
+          "allDay": false,
+          "startTime": "0730",
+          "endTime": "1700",
+          "uid": "771c7efe-a0c7-4062-b29f-a4ebcb66e690",
+          "category": "clinical"
+        }
+      ]
+    },
+    {
       "date": "2027-01-12",
       "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-01-12",
+          "title": "Office",
+          "location": "",
+          "notes": "",
+          "allDay": true,
+          "startTime": null,
+          "endTime": null,
+          "uid": "0b99d295-03ac-4b8d-b32e-2bb44521a465",
+          "category": "office"
+        },
         {
           "calendar": "qgenda",
           "date": "2027-01-12",
@@ -3309,6 +3338,57 @@
           "endTime": "1300",
           "uid": "63925dc3-17c3-4a69-9239-65a1cd65a03b",
           "category": "conference"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-01-13",
+          "title": "Office",
+          "location": "",
+          "notes": "",
+          "allDay": true,
+          "startTime": null,
+          "endTime": null,
+          "uid": "6fb902e5-7dcd-488e-8648-6104fb02b4e0",
+          "category": "office"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-01-14",
+          "title": "Office",
+          "location": "",
+          "notes": "",
+          "allDay": true,
+          "startTime": null,
+          "endTime": null,
+          "uid": "917534de-b517-4ee5-ad84-68603164e719",
+          "category": "office"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-01-15",
+          "title": "Ultrasound",
+          "location": "",
+          "notes": "",
+          "allDay": false,
+          "startTime": "0745",
+          "endTime": "1700",
+          "uid": "704c5ce0-c923-4c83-8241-5c54f9afa52b",
+          "category": "clinical"
         }
       ]
     },
@@ -3394,23 +3474,6 @@
           "endTime": null,
           "uid": "61c937b6-45c3-4b7a-86d1-7b0d3b75650a",
           "category": "away"
-        }
-      ]
-    },
-    {
-      "date": "2027-01-26",
-      "assignments": [
-        {
-          "calendar": "qgenda",
-          "date": "2027-01-26",
-          "title": "Solid Tumor Board",
-          "location": "",
-          "notes": "",
-          "allDay": false,
-          "startTime": "1200",
-          "endTime": "1300",
-          "uid": "c1219baf-2075-4424-9749-d016cac2ba08",
-          "category": "conference"
         }
       ]
     },
@@ -3931,23 +3994,6 @@
       ]
     },
     {
-      "date": "2027-04-06",
-      "assignments": [
-        {
-          "calendar": "qgenda",
-          "date": "2027-04-06",
-          "title": "Solid Tumor Board",
-          "location": "",
-          "notes": "",
-          "allDay": false,
-          "startTime": "1200",
-          "endTime": "1300",
-          "uid": "84c5262b-efc2-4ef9-b851-01a84329fa86",
-          "category": "conference"
-        }
-      ]
-    },
-    {
       "date": "2027-04-09",
       "assignments": [
         {
@@ -4155,18 +4201,6 @@
           "endTime": null,
           "uid": "3e4274ad-0a70-47c2-887c-6e3f28f829aa",
           "category": "away"
-        },
-        {
-          "calendar": "qgenda",
-          "date": "2027-05-04",
-          "title": "Solid Tumor Board",
-          "location": "",
-          "notes": "",
-          "allDay": false,
-          "startTime": "1200",
-          "endTime": "1300",
-          "uid": "23d67b80-40ec-4e56-85ef-8dd05fc1d04d",
-          "category": "conference"
         }
       ]
     },
@@ -4485,23 +4519,6 @@
           "endTime": "1700",
           "uid": "870c3164-c3f5-461e-b5f5-1ea7a4f431e3",
           "category": "call"
-        }
-      ]
-    },
-    {
-      "date": "2027-06-15",
-      "assignments": [
-        {
-          "calendar": "qgenda",
-          "date": "2027-06-15",
-          "title": "Solid Tumor Board",
-          "location": "",
-          "notes": "",
-          "allDay": false,
-          "startTime": "1200",
-          "endTime": "1300",
-          "uid": "58e82a9d-dd8f-4e02-bb9d-af4a3b29d322",
-          "category": "conference"
         }
       ]
     },
