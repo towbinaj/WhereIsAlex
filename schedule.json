@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-17T20:26:19.622Z",
+  "_generatedAt": "2026-12-18T20:26:03.736Z",
   "person": "Alex",
   "displayTimeZone": "America/New_York",
   "fiscalYear": {
@@ -3583,18 +3583,6 @@
           "endTime": null,
           "uid": "3a87bb27-bf52-4525-92f6-35b0b22d8c89",
           "category": "away"
-        },
-        {
-          "calendar": "qgenda",
-          "date": "2027-02-09",
-          "title": "Solid Tumor Board",
-          "location": "",
-          "notes": "",
-          "allDay": false,
-          "startTime": "1200",
-          "endTime": "1300",
-          "uid": "1092304b-f161-471a-a0b3-10061359dcb1",
-          "category": "conference"
         }
       ]
     },
@@ -3800,18 +3788,6 @@
     {
       "date": "2027-03-09",
       "assignments": [
-        {
-          "calendar": "qgenda",
-          "date": "2027-03-09",
-          "title": "Solid Tumor Board",
-          "location": "",
-          "notes": "",
-          "allDay": false,
-          "startTime": "1200",
-          "endTime": "1300",
-          "uid": "558bd534-fc8c-4e22-a22b-a21cd77df86a",
-          "category": "conference"
-        },
         {
           "calendar": "qgenda",
           "date": "2027-03-09",
@@ -4040,23 +4016,6 @@
       ]
     },
     {
-      "date": "2027-04-13",
-      "assignments": [
-        {
-          "calendar": "qgenda",
-          "date": "2027-04-13",
-          "title": "Solid Tumor Board",
-          "location": "",
-          "notes": "",
-          "allDay": false,
-          "startTime": "1200",
-          "endTime": "1300",
-          "uid": "9928a537-9ce0-422c-92f3-a08f6b94ad08",
-          "category": "conference"
-        }
-      ]
-    },
-    {
       "date": "2027-04-15",
       "assignments": [
         {
@@ -4121,18 +4080,6 @@
           "endTime": null,
           "uid": "d4c277b1-8891-413a-bd36-bbc5c1c86696",
           "category": "away"
-        },
-        {
-          "calendar": "qgenda",
-          "date": "2027-04-20",
-          "title": "Solid Tumor Board",
-          "location": "",
-          "notes": "",
-          "allDay": false,
-          "startTime": "1200",
-          "endTime": "1300",
-          "uid": "e4f7c6ad-fbf5-4ba1-994d-3e34f2d35f21",
-          "category": "conference"
         }
       ]
     },
