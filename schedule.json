@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-19T19:41:13.748Z",
+  "_generatedAt": "2026-12-21T22:54:23.390Z",
   "person": "Alex",
   "displayTimeZone": "America/New_York",
   "fiscalYear": {
@@ -3108,18 +3108,6 @@
           "endTime": null,
           "uid": "5cb0612d-0fa4-48e5-8888-f2748224fb49",
           "category": "office"
-        },
-        {
-          "calendar": "qgenda",
-          "date": "2026-12-29",
-          "title": "Solid Tumor Board",
-          "location": "",
-          "notes": "",
-          "allDay": false,
-          "startTime": "1200",
-          "endTime": "1300",
-          "uid": "dd338f5b-a0ea-4a7a-bfa5-e76da5db7100",
-          "category": "conference"
         }
       ]
     },
