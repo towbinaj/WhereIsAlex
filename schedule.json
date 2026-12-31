@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-30T21:56:57.189Z",
+  "_generatedAt": "2026-12-31T12:04:34.047Z",
   "person": "Alex",
   "displayTimeZone": "America/New_York",
   "fiscalYear": {
@@ -4135,23 +4135,6 @@
           "startTime": null,
           "endTime": null,
           "uid": "3e4274ad-0a70-47c2-887c-6e3f28f829aa",
-          "category": "away"
-        }
-      ]
-    },
-    {
-      "date": "2027-05-05",
-      "assignments": [
-        {
-          "calendar": "qgenda",
-          "date": "2027-05-05",
-          "title": "Off",
-          "location": "",
-          "notes": "",
-          "allDay": true,
-          "startTime": null,
-          "endTime": null,
-          "uid": "deba4976-f4ab-427c-8545-aee90349c9a8",
           "category": "away"
         }
       ]
