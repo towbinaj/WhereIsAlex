@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-31T12:04:34.047Z",
+  "_generatedAt": "2026-12-31T21:47:19.018Z",
   "person": "Alex",
   "displayTimeZone": "America/New_York",
   "fiscalYear": {
@@ -3400,6 +3400,18 @@
     {
       "date": "2027-01-19",
       "assignments": [
+        {
+          "calendar": "qgenda",
+          "date": "2027-01-19",
+          "title": "Office",
+          "location": "",
+          "notes": "",
+          "allDay": true,
+          "startTime": null,
+          "endTime": null,
+          "uid": "f81e6c1d-b064-4112-aa66-f7c5166f2bf0",
+          "category": "office"
+        },
         {
           "calendar": "qgenda",
           "date": "2027-01-19",
